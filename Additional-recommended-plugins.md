@@ -4,4 +4,3 @@ Defaults.nvim strives to be a good starting point for users to build their own c
 * vim-repeat
 * vim-surround
 * vim-sleuth
-* vim-polyglot
