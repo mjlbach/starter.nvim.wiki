@@ -11,7 +11,7 @@ vim.api.nvim_set_keymap('v', '<A-k>', ':m \'<-2<CR>gv=gv', { noremap = true})
 ```
 
 The following adds a toggle to disable indentlines for easier mouse block pasting:
-```
+```lua
 -- Toggle to disable mouse mode and indentlines for easier paste
 ToggleMouse = function()
   if vim.o.mouse == 'a' then
