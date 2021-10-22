@@ -1,1 +1,1 @@
-Welcome to the defaults.nvim wiki!
+Welcome to the kickstart.nvim wiki!
