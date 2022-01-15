@@ -1,7 +1,5 @@
 The following plugins are worth investigating to see if they meet your usecase:
 
-* telescope-fzf-native
-  * This replaces the lua based filtering method of telescope with one written in C. This substantially improves Telescope's performance (and sorting quality)
 * vim-vinegar or vim-dirvish
   * Enhances or replaces netrw, the file manager
 * vim-repeat
