@@ -7,4 +7,6 @@ The following plugins are worth investigating to see if they meet your usecase:
 * vim-surround or vim-sandwhich
   * allows changing the surround from one "option" to another { option } with text motions
 * vim-sleuth
-  * auto-detects the indent rules for your project
+  * auto-detects the indent rules for your project, also respects settings from editorconfig
+* [impatient.nvim](https://github.com/lewis6991/impatient.nvim)
+  * Kickstart should be "fast", but if you really want to optimize startup time you can try impatient.nvim which caches lua bytecode
