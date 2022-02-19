@@ -1,6 +1,6 @@
 The following plugins are worth investigating to see if they meet your usecase:
 
-* [vim-vinegar](https://github.com/tpope/vim-vinegar) or vim-dirvish
+* [vim-vinegar](https://github.com/tpope/vim-vinegar) or [vim-dirvish](https://github.com/justinmk/vim-dirvish)
   * Enhances or replaces netrw, the file manager
 * [vim-repeat](https://github.com/tpope/vim-repeat)
   * used with tpope (and more)'s plugins to make the repeat operator ('.') work on more operations
